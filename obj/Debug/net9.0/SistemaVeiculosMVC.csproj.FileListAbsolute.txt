@@ -1,0 +1,8 @@
+C:\Users\24714193805\Desktop\SistemaVeiculosMVC\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\24714193805\Desktop\SistemaVeiculosMVC\obj\Debug\net9.0\SistemaVeiculosMVC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\24714193805\Desktop\SistemaVeiculosMVC\obj\Debug\net9.0\SistemaVeiculosMVC.AssemblyInfoInputs.cache
+C:\Users\24714193805\Desktop\SistemaVeiculosMVC\obj\Debug\net9.0\SistemaVeiculosMVC.AssemblyInfo.cs
+C:\Users\24714193805\Desktop\SistemaVeiculosMVC\obj\Debug\net9.0\SistemaVeiculosMVC.csproj.CoreCompileInputs.cache
+C:\Users\24714193805\Desktop\SistemaVeiculosMVC\obj\Debug\net9.0\SistemaVeiculosMVC.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\24714193805\Desktop\SistemaVeiculosMVC\obj\Debug\net9.0\SistemaVeiculosMVC.RazorAssemblyInfo.cache
+C:\Users\24714193805\Desktop\SistemaVeiculosMVC\obj\Debug\net9.0\SistemaVeiculosMVC.RazorAssemblyInfo.cs
