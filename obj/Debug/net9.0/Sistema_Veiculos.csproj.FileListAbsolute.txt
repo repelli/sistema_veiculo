@@ -1,0 +1,14 @@
+C:\Users\24714193805\Desktop\Sistema_Veiculos\obj\Debug\net9.0\Sistema_Veiculos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\24714193805\Desktop\Sistema_Veiculos\obj\Debug\net9.0\Sistema_Veiculos.AssemblyInfoInputs.cache
+C:\Users\24714193805\Desktop\Sistema_Veiculos\obj\Debug\net9.0\Sistema_Veiculos.AssemblyInfo.cs
+C:\Users\24714193805\Desktop\Sistema_Veiculos\obj\Debug\net9.0\Sistema_Veiculos.csproj.CoreCompileInputs.cache
+C:\Users\24714193805\Desktop\Sistema_Veiculos\bin\Debug\net9.0\Sistema_Veiculos.exe
+C:\Users\24714193805\Desktop\Sistema_Veiculos\bin\Debug\net9.0\Sistema_Veiculos.deps.json
+C:\Users\24714193805\Desktop\Sistema_Veiculos\bin\Debug\net9.0\Sistema_Veiculos.runtimeconfig.json
+C:\Users\24714193805\Desktop\Sistema_Veiculos\bin\Debug\net9.0\Sistema_Veiculos.dll
+C:\Users\24714193805\Desktop\Sistema_Veiculos\bin\Debug\net9.0\Sistema_Veiculos.pdb
+C:\Users\24714193805\Desktop\Sistema_Veiculos\obj\Debug\net9.0\Sistema_Veiculos.dll
+C:\Users\24714193805\Desktop\Sistema_Veiculos\obj\Debug\net9.0\refint\Sistema_Veiculos.dll
+C:\Users\24714193805\Desktop\Sistema_Veiculos\obj\Debug\net9.0\Sistema_Veiculos.pdb
+C:\Users\24714193805\Desktop\Sistema_Veiculos\obj\Debug\net9.0\Sistema_Veiculos.genruntimeconfig.cache
+C:\Users\24714193805\Desktop\Sistema_Veiculos\obj\Debug\net9.0\ref\Sistema_Veiculos.dll
